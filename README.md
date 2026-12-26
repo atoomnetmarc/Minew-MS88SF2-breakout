@@ -4,17 +4,17 @@ This is a simple breakout board for the nRF52840 Minew MS88SF2 module.
 
 # Assembly instructions
 
-Solder all components except the module. Clean PCB.
+Solder all components except the module. Clean the PCB.
 
-Test if 3V3 regulator works by connecting 5V to VIN5V-pin (with 50mA power limit). The board should not use any significant current. Measure the 3V3O-pin, it should be 3.3V.
+Test if the 3V3 regulator works. Connect 5V, current limited to 50mA, to the VIN5V pin. The board should not use any significant current. Measure the voltage on the 3V3O pin. It should be 3.3V.
 
-Now solder module.
+Now solder the module.
 
-Do not forget to connect an antenna if using the MS88SF2-U.FL module.
+Do not forget to connect an antenna if you use the MS88SF2-U.FL module.
 
 # Checklist (WIP) V1.0 PCB
 
-Testing and working? (after bodge fix, see V1.1 changelog)
+Tested and working? (after bodge fix, see V1.1 changelog)
 
 :ballot_box_with_check:SWD (SWDIO, SWCLK, SWO)\
 :ballot_box_with_check:RESET (P0.18)\
